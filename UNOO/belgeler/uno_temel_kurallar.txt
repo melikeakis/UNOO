@@ -1,0 +1,37 @@
+UNO KART OYUNU - TEMEL KURALLAR (ÖZET)
+
+Bu belge, Uno kart oyununun temel kurallarının eğitim amacıyla yapay zekâ desteğiyle hazırlanmış özetidir. Resmî kural kitapçığından birebir alıntı içermez.
+
+1. OYUNUN AMACI
+Uno, 2 ile 10 kişi arasında oynanabilen bir kart oyunudur. Her oyuncunun amacı elindeki bütün kartlardan en önce kurtulmaktır. Elindeki son kartı atan oyuncu eli kazanır. Elin sonunda kazanan oyuncu puan toplar (puanlama ayrı bir belgede anlatılmıştır).
+
+2. OYUNUN KARTLARI
+Standart bir Uno destesi 108 karttan oluşur. Kartlar şu şekilde dağılır:
+- 76 sayı kartı: Kırmızı, sarı, yeşil ve mavi olmak üzere dört renkte 0'dan 9'a kadar numaralı kartlardır. Her renkte bir tane 0 kartı, 1'den 9'a kadar her sayıdan ise ikişer kart bulunur.
+- 24 aksiyon kartı: Her renkten ikişer tane Skip (Atla), ikişer tane Reverse (Yön Değiştir) ve ikişer tane Draw Two (İki Çek) kartı vardır. Bu da toplam 8 Skip, 8 Reverse ve 8 Draw Two eder.
+- 8 joker kart: 4 tane Wild (Joker) ve 4 tane Wild Draw Four (Joker Dört Çek) kartı vardır. Joker kartların rengi yoktur.
+
+3. OYUNA BAŞLAMA
+Kartlar karıştırılır ve her oyuncuya 7 kart dağıtılır. Kalan kartlar kapalı olarak masanın ortasına çekme destesi olarak konur. Çekme destesinin en üstündeki kart açılır ve atılan kartlar destesinin ilk kartı olur. Oyun, kartları dağıtan oyuncunun solundaki oyuncuyla saat yönünde başlar.
+
+4. SIRA GELDİĞİNDE NE YAPILIR
+Sırası gelen oyuncu, atılan kartlar destesinin en üstündeki kartla aynı renkte, aynı sayıda ya da aynı sembolde bir kart oynayabilir. Örneğin üstte kırmızı 7 varsa oyuncu herhangi bir kırmızı kartı ya da herhangi bir rengin 7 kartını oynayabilir. Joker kartlar özel kurallara göre oynanır.
+Oyuncunun oynayabileceği uygun bir kartı yoksa çekme destesinden bir kart çeker. Çektiği kart oynanabilir durumdaysa hemen oynayabilir. Oynanamıyorsa sıra bir sonraki oyuncuya geçer.
+
+5. AKSİYON KARTLARI
+Skip (Atla): Bu kart oynanınca sıradaki oyuncu sırasını kaybeder ve oyun bir sonraki oyuncuyla devam eder.
+Reverse (Yön Değiştir): Bu kart oyunun yönünü tersine çevirir. Saat yönünde ilerleyen oyun saat yönünün tersine döner, tersi de geçerlidir. İki kişilik oyunda Reverse kartı Skip kartı gibi çalışır.
+Draw Two (İki Çek): Sıradaki oyuncu çekme destesinden 2 kart çeker ve sırasını kaybeder. Draw Two kartı yalnızca aynı renkteki bir karta ya da başka bir Draw Two kartının üstüne oynanabilir.
+
+6. JOKER KARTLAR
+Wild (Joker): Oynayan oyuncu istediği rengi seçer. Wild kart, oyuncunun elinde başka kartlar olsa bile istediği zaman oynanabilir. Sonraki oyuncular seçilen renge uygun kart oynamak zorundadır.
+Wild Draw Four (Joker Dört Çek): Oynayan oyuncu yeni rengi seçer, sıradaki oyuncu 4 kart çeker ve sırasını kaybeder. Bu kart yalnızca oyuncunun elinde atılan kartlar destesinin üstündeki renkten hiç kart yoksa oynanabilir. Elinde sayı ya da sembol olarak eşleşen bir kart olması bu kartı oynamaya engel değildir, yalnızca renk önemlidir. Bu kart oynandığında sıradaki oyuncu kuralın çiğnendiğini düşünüyorsa itiraz edebilir. İtirazın nasıl sonuçlandığı puanlama ve varyantlar belgesinde anlatılmıştır.
+
+7. "UNO" DEMEK
+Bir oyuncunun elinde tek kart kaldığında, kartı attıktan hemen sonra "UNO" demesi gerekir. Oyuncu "UNO" demeyi unutur ve bir sonraki oyuncu kart oynamadan önce başka bir oyuncu bunu fark edip yakalarsa, "UNO" demeyi unutan oyuncu ceza olarak çekme destesinden 2 kart çeker. Bir sonraki oyuncu oynadıktan sonra yakalama yapılamaz.
+
+8. ÇEKME DESTESİNİN BİTMESİ
+Çekme destesi biterse atılan kartlar destesinin en üstteki kartı hariç tüm kartları karıştırılır ve yeni çekme destesi olarak kullanılır. Oyun bu şekilde kesintisiz devam eder.
+
+9. ELİN BİTMESİ
+Bir oyuncu elindeki son kartı oynadığında el biter. Son kart bir Draw Two ya da Wild Draw Four ise sıradaki oyuncu yine de gerekli kartları çeker ve ardından puanlar hesaplanır.

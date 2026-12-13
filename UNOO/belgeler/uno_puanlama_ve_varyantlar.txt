@@ -1,0 +1,36 @@
+UNO KART OYUNU - PUANLAMA, İTİRAZ KURALI VE EV KURALLARI (ÖZET)
+
+Bu belge, Uno oyununda puan hesabını, Wild Draw Four itirazını ve arkadaş ortamlarında sık kullanılan ev kurallarını anlatan, eğitim amacıyla yapay zekâ desteğiyle hazırlanmış bir özettir.
+
+1. PUAN HESABI
+Bir el bittiğinde eli kazanan oyuncu, diğer oyuncuların ellerinde kalan kartların puanlarının toplamını kendi puanına ekler. Kartların puan değerleri şöyledir:
+- Sayı kartları (0-9): Üzerindeki sayı kadar puan. Örneğin 7 numaralı kart 7 puandır, 0 kartı sıfır puandır.
+- Skip (Atla), Reverse (Yön Değiştir) ve Draw Two (İki Çek): Her biri 20 puandır.
+- Wild (Joker) ve Wild Draw Four (Joker Dört Çek): Her biri 50 puandır.
+Örnek: El bittiğinde bir rakibin elinde bir Wild, bir Skip ve bir 5 kartı kalmışsa bu rakip kazanana 50 + 20 + 5 = 75 puan kazandırır.
+
+2. OYUNUN KAZANANI
+Eller tekrarlanarak oynanır ve oyuncuların puanları eller boyunca birikir. Toplam puanı ilk olarak 500'e ulaşan oyuncu oyunu kazanır. Kısa bir oyun isteyen gruplar hedef puanı kendi aralarında düşürebilir; ancak standart hedef 500 puandır.
+
+3. WILD DRAW FOUR İTİRAZI
+Wild Draw Four kartı yalnızca oyuncunun elinde atılan kartlar destesinin üstündeki renkten kart yoksa oynanabilir. Bir oyuncu bu kartı oynadığında, 4 kart çekmesi gereken sıradaki oyuncu kuralın çiğnendiğinden şüpheleniyorsa itiraz edebilir. İtiraz edildiğinde Wild Draw Four'u oynayan oyuncu elini itiraz eden oyuncuya gösterir. Sonuç iki şekilde olur:
+- Oynayan oyuncu haksızsa, yani elinde o renkte kart varsa, cezayı kendisi çeker: 4 kart çeker. İtiraz eden oyuncu ise kart çekmez ve sırasını kaybetmez.
+- Oynayan oyuncu haklıysa, yani elinde o renkte kart yoksa, itiraz eden oyuncu 6 kart çeker (normal 4 kart artı 2 kart ceza) ve sırasını kaybeder.
+İtiraz hakkı yalnızca Wild Draw Four için geçerlidir; diğer kartlara itiraz edilemez.
+
+4. SIK KULLANILAN EV KURALLARI (RESMÎ KURAL DEĞİLDİR)
+Aşağıdaki kurallar resmî kural olmayıp arkadaş gruplarında oynanan eklemelerdir. Oyuna başlamadan önce herkesin kabul etmesi gerekir.
+- Kart yığma: Bir oyuncu Draw Two oynadığında sıradaki oyuncu kendi elindeki bir Draw Two kartını üstüne oynayarak cezayı bir sonraki oyuncuya aktarabilir. Ceza toplanır; bu durumda iki Draw Two oynanmışsa son oyuncu 4 kart çeker.
+- Atma kuralı (aynı sayı): Elinde aynı sayı ve aynı renkte iki kart olan oyuncu, sırası olmasa bile hemen kartı atabilir.
+- Hızlı oyun: Oyuncular çekme destesinden kart çekerken oynanabilir kart gelene kadar çekmeye devam eder.
+Bu ev kuralları kullanılmadan oynanan oyun, standart Uno kurallarına göre oynanmış sayılır.
+
+5. SIK SORULAN SORULAR
+Soru: Elimde tek kart varken "UNO" demeyi unutursam ne olur?
+Cevap: Kartı attıktan sonra bir sonraki oyuncu oynamadan önce yakalanırsan 2 kart çekersin. Daha geç yakalanırsan ceza uygulanmaz.
+Soru: Oynayabileceğim kart yoksa ne yaparım?
+Cevap: Çekme destesinden bir kart çekersin; oynanabiliyorsa hemen oynayabilirsin.
+Soru: Son kartım bir aksiyon kartıysa ne olur?
+Cevap: Kart yine de etkisini gösterir. Örneğin son kartın Draw Two ise sıradaki oyuncu 2 kart çeker, sonra puan hesabına geçilir.
+Soru: Wild kartı kaç puandır?
+Cevap: 50 puandır. Wild Draw Four da 50 puandır.
